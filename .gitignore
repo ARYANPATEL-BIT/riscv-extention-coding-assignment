@@ -1,0 +1,6 @@
+node_modules/
+data/
+output/
+coverage/
+.DS_Store
+*.log
