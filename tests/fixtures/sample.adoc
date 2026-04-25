@@ -1,0 +1,26 @@
+[[zba]]
+== "Zba" Extension for Address Generation, Version 1.0
+
+The Zba extension provides instructions for accelerating address
+generation. These instructions shift a source register and add it
+to a second source register.
+
+=== SH1ADD
+
+SH1ADD shifts rs1 left by 1 bit and adds the result to rs2.
+
+[[zicsr]]
+== "Zicsr", Control and Status Register (CSR) Instructions
+
+This extension provides the full set of CSR instructions. The
+Zicsr extension is part of the base ISA.
+
+The M extension provides integer multiplication and division
+instructions. These should not be confused with memory operations.
+
+Some stores and simple scalar operations also use the zero register,
+but those are not extensions — they are just architecture features.
+
+The Svnapot extension enables NAPOT page table entries.
+
+The Zfinx extension provides floating-point in integer registers.

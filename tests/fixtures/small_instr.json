@@ -1,0 +1,50 @@
+{
+  "add": {
+    "encoding": "0000000----------000-----0110011",
+    "extension": ["rv_i"],
+    "match": "0x00000033",
+    "mask": "0xfe00707f"
+  },
+  "sub": {
+    "encoding": "0100000----------000-----0110011",
+    "extension": ["rv_i"],
+    "match": "0x40000033",
+    "mask": "0xfe00707f"
+  },
+  "mul": {
+    "encoding": "0000001----------000-----0110011",
+    "extension": ["rv_m"],
+    "match": "0x02000033",
+    "mask": "0xfe00707f"
+  },
+  "sh1add": {
+    "encoding": "0010000----------010-----0110011",
+    "extension": ["rv_zba"],
+    "match": "0x20002033",
+    "mask": "0xfe00707f"
+  },
+  "sh2add": {
+    "encoding": "0010000----------100-----0110011",
+    "extension": ["rv_zba"],
+    "match": "0x20004033",
+    "mask": "0xfe00707f"
+  },
+  "andn": {
+    "encoding": "0100000----------111-----0110011",
+    "extension": ["rv_zbb", "rv_zbkb"],
+    "match": "0x40007033",
+    "mask": "0xfe00707f"
+  },
+  "clmul": {
+    "encoding": "0000101----------001-----0110011",
+    "extension": ["rv_zbc", "rv_zbkc"],
+    "match": "0x0a001033",
+    "mask": "0xfe00707f"
+  },
+  "csrrw": {
+    "encoding": "-----------------001-----1110011",
+    "extension": ["rv_zicsr"],
+    "match": "0x00001073",
+    "mask": "0x0000707f"
+  }
+}
